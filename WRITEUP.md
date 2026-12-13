@@ -8,7 +8,7 @@ The clarification node calls `interrupt()` for ambiguous requests and resumes wi
 
 # Failure modes
 
-Adzuna failures return structured error records rather than exceptions. Missing salaries produce low-confidence directional salary findings. Small datasets remain usable but are explicitly caveated. Provider failures fall back across Gemini, Groq, and Ollama. No posting-level evidence is invented.
+Arbeitnow failures return structured error records rather than exceptions. Missing salaries produce low-confidence directional salary findings. Small datasets remain usable but are explicitly caveated. Provider failures fall back across Gemini, Groq, and Ollama. No posting-level evidence is invented.
 
 # Next steps
 

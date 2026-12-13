@@ -330,7 +330,7 @@ def brief_node(state: AgentState) -> Dict:
         notes.append(f"Clarifying questions: {json.dumps(state['questions'])}")
         notes.append(f"Answers: {json.dumps(state.get('answers', {}), ensure_ascii=False)}")
     if count == 0:
-        notes.append("No postings were available; verify Adzuna credentials and the role/location.")
+        notes.append("No postings were available; verify public jobs API availability and the role/location.")
     if count < 30:
         notes.append("The posting sample is below the target of 30.")
     if not any(p.get("salary_min") or p.get("salary_max") for p in state.get("postings", [])):

@@ -20,5 +20,5 @@ For Data Analyst in Bangalore, 0 relevant, deduplicated postings were available 
 
 - Questions asked: none
 - Postings analysed: 0
-- Adzuna credentials were not configured
+- Arbeitnow public API used
 - Search broadenings used: 2
