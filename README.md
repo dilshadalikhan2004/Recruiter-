@@ -20,9 +20,11 @@ A LangGraph and LangChain agent that turns a hiring request into an evidence-bac
 4. Copy `.env.example` to `.env` and add your keys.
 5. Run: `streamlit run app.py`
 
-## Adzuna
+## Jobs data
 
-Create a free Adzuna developer application and provide `ADZUNA_APP_ID` and `ADZUNA_APP_KEY`.
+The agent uses Arbeitnow as a no-key, no-payment fallback. Adzuna remains supported as the preferred provider when `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` are configured. If Adzuna credentials are absent or Adzuna fails, the tool automatically falls back to the public Arbeitnow API.
+
+For broader, location-specific coverage, create a free Adzuna developer application when available. The assessment permits another public jobs API.
 
 ## LLM providers
 
