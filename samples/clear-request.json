@@ -1,0 +1,19 @@
+{
+  "summary": "For Data Analyst in Bangalore, 0 relevant, deduplicated postings were available for this brief.",
+  "insights": [
+    {"finding": "No live postings were returned in this credential-free demonstration.", "confidence": "Low", "postings_behind": 0}
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "Insufficient disclosed pay data",
+    "top_skills": ["SQL"]
+  },
+  "hiring_outlook": "Hard to fill",
+  "hiring_outlook_reason": "The sample is empty, so this is a data-availability warning rather than evidence of talent scarcity.",
+  "run_notes": [
+    "Questions asked: none",
+    "Postings analysed: 0",
+    "Assumptions: Adzuna credentials were not configured",
+    "Search broadenings used: 2"
+  ]
+}

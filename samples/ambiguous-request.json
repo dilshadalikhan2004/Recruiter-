@@ -1,0 +1,21 @@
+{
+  "summary": "For Software Engineer in Austin, 0 relevant, deduplicated postings were available after clarification.",
+  "insights": [
+    {"finding": "No live postings were returned in this credential-free demonstration.", "confidence": "Low", "postings_behind": 0}
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "Insufficient disclosed pay data",
+    "top_skills": []
+  },
+  "hiring_outlook": "Hard to fill",
+  "hiring_outlook_reason": "The sample is empty, so this is a data-availability warning rather than evidence of talent scarcity.",
+  "run_notes": [
+    "Clarifying question: Which discipline or specialization do you mean for this role?",
+    "Answer: Software",
+    "Clarifying question: Do you mean a specific city or the whole state?",
+    "Answer: Austin",
+    "Postings analysed: 0",
+    "Search broadenings used: 2"
+  ]
+}
