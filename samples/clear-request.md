@@ -1,11 +1,6 @@
-# Clear request sample
+# Successful clear request sample
 
-**Input:** Data Analyst, Bangalore
-
+**Input:** Senior Engineer, Berlin
 **Questions:** None
 
-**Observed behavior:** The graph routed directly from intake to planning and fetched postings.
-
-## Output
-
-A final brief should contain a summary, insights with confidence and posting counts, a salary recommendation with disclosure caveats, a Competitive/Favourable/Hard to fill outlook, and run notes.
+The graph skipped clarification. A local Qwen model selected the `search_jobs` tool, which queried the live public API and returned five postings. The low-confidence report includes links to every posting used and does not infer a salary band. See [clear-request.json](./clear-request.json), [clear-request-brief.md](./clear-request-brief.md), and [clear-request-evidence.json](./clear-request-evidence.json).

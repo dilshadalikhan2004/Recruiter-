@@ -1,0 +1,13 @@
+{
+  "questions_asked": [
+    "Which discipline or specialization do you mean for this role?",
+    "Do you mean a specific city or the whole state?"
+  ],
+  "answers": {
+    "role_specialization": "Software",
+    "location_scope": "whole state",
+    "location": "Texas"
+  },
+  "resumed_on_same_thread": true,
+  "thread_id": "8df54ae5-6f20-4da5-bbb1-d927d0d0ed75"
+}

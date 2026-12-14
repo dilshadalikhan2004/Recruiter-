@@ -2,14 +2,8 @@
 
 **Input:** Engineer, Texas
 
-**Questions:**
-1. Which discipline or specialization do you mean for this role?
-2. Do you mean a specific city or the whole state?
+**Clarifying questions and answers:**
+- Which discipline or specialization do you mean for this role? — Software
+- Do you mean a specific city or the whole state? — Austin
 
-**Resume answers:**
-- Software Engineer
-- Austin, Texas
-
-## Output
-
-The graph resumes on the same thread and plans/fetches a Software Engineer search in Austin, Texas. It records the questions and answers in run notes.
+The graph paused, resumed on the same thread, and used deterministic fallback search for Software Engineer postings in Austin. The public source returned no matches, so the brief reports zero postings and makes no salary or skill claims. See [ambiguous-request.json](./ambiguous-request.json), [ambiguous-request-brief.md](./ambiguous-request-brief.md), and [clarification/search evidence](./ambiguous-request-evidence.json).

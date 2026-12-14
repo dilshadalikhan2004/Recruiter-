@@ -1,0 +1,72 @@
+{
+  "captured_at": "2026-12-14T06:36:44.645191+00:00",
+  "source": "https://www.arbeitnow.com/api/job-board-api",
+  "execution_mode": "deterministic search and analysis; LLM_PROVIDER=none",
+  "model_provider_enabled": false,
+  "model_selected_tool_call_executed": false,
+  "graph_search_tool_calls": [
+    {
+      "title": "Software Engineer",
+      "location": "Texas",
+      "broadening_level": 0,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    },
+    {
+      "title": "Software Engineering",
+      "location": "Texas",
+      "broadening_level": 0,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "location": "Texas",
+      "broadening_level": 1,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    },
+    {
+      "title": "Software Engineering",
+      "location": "Texas",
+      "broadening_level": 1,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "location": "Texas",
+      "broadening_level": 2,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    },
+    {
+      "title": "Software Engineering",
+      "location": "Texas",
+      "broadening_level": 2,
+      "result_count": 0,
+      "errors": [
+        "Arbeitnow pagination stopped before all linked pages were fetched"
+      ]
+    }
+  ],
+  "api_page_scan": {
+    "pages": 5,
+    "pagination_truncated": true,
+    "page_limit": 5,
+    "later_search_attempts_reused_cached_pages": true
+  },
+  "pagination_page_limit": 5,
+  "same_thread_resume": true,
+  "notes": "Captured from the running LangGraph against the public API. No model was initialized and no posting data was fabricated."
+}

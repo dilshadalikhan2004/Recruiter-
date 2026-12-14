@@ -1,19 +1,45 @@
 {
-  "summary": "For Data Analyst in Bangalore, 0 relevant, deduplicated postings were available for this brief.",
+  "summary": "Found 5 matching postings for Senior Engineer in Berlin. 5 were posted in the last 30 days, and 0% included salary values.",
   "insights": [
-    {"finding": "No live postings were returned in this credential-free demonstration.", "confidence": "Low", "postings_behind": 0}
+    {
+      "finding": "5 deduplicated postings were found; 5 were posted in the last 7 days and 5 in the last 30 days.",
+      "confidence": "Low",
+      "postings_behind": 5
+    },
+    {
+      "finding": "Most frequent employers in this sample: Skdse (2), Ingestro (1), Lovehoney Group (1), CONROO GmbH (1).",
+      "confidence": "Low",
+      "postings_behind": 5
+    },
+    {
+      "finding": "0% of postings included salary values, but the available currency and period data do not support comparable salary percentiles.",
+      "confidence": "Low",
+      "postings_behind": 5
+    },
+    {
+      "finding": "Most-mentioned skills, counted once per posting: Python (3 postings), React (2 postings), Communication (2 postings), Machine Learning (2 postings), Docker (2 postings).",
+      "confidence": "Low",
+      "postings_behind": 5
+    }
   ],
   "recommendations": {
-    "suggested_title": "Data Analyst",
-    "salary_band": "Insufficient disclosed pay data",
-    "top_skills": ["SQL"]
+    "suggested_title": "Senior Engineer",
+    "salary_band": null,
+    "top_skills": [
+      "Python",
+      "React",
+      "Communication",
+      "Machine Learning",
+      "Docker"
+    ]
   },
-  "hiring_outlook": "Hard to fill",
-  "hiring_outlook_reason": "The sample is empty, so this is a data-availability warning rather than evidence of talent scarcity.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Hiring outlook cannot be confidently established from job-posting counts alone; Competitive is included only as the required provisional label, not as a claim about market demand.",
   "run_notes": [
-    "Questions asked: none",
-    "Postings analysed: 0",
-    "Assumptions: Adzuna credentials were not configured",
-    "Search broadenings used: 2"
+    "Source: public Arbeitnow job-board API, page 1.",
+    "Postings analysed: 5",
+    "Search broadenings used: 2 (maximum 2)",
+    "Model selected and executed the search_jobs tool; its live API results were analyzed.",
+    "The sample is below the target of 30 and has no disclosed salary data."
   ]
 }

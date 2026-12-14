@@ -1,0 +1,59 @@
+{
+  "summary": "Found 0 matching postings for Data Analyst in Bangalore. Posting dates are unavailable; salary coverage unavailable because no postings were found.",
+  "insights": [
+    {
+      "finding": "0 deduplicated postings were found; posting dates are unavailable.",
+      "confidence": "Low",
+      "postings_behind": 0,
+      "evidence_explanation": "0 of 0 postings had parseable source dates; recency counts use only those records.",
+      "evidence_coverage": 0.0
+    },
+    {
+      "finding": "Employer distribution could not be established from the returned records.",
+      "confidence": "Low",
+      "postings_behind": 0,
+      "evidence_explanation": "0 of 0 postings had a known employer name.",
+      "evidence_coverage": 0.0
+    },
+    {
+      "finding": "Salary coverage is unavailable because no postings were found.",
+      "confidence": "Low",
+      "postings_behind": 0,
+      "evidence_explanation": "0 of 0 postings disclosed numeric salary; 0 had a supported currency and period.",
+      "evidence_coverage": 0.0
+    },
+    {
+      "finding": "No recognized skills were found in the returned posting titles or descriptions.",
+      "confidence": "Low",
+      "postings_behind": 0,
+      "evidence_explanation": "0 of 0 postings contained a recognized skill term.",
+      "evidence_coverage": 0.0
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": null,
+    "top_skills": []
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Hiring outlook cannot be confidently established from job-posting counts alone; Competitive is included only as the required provisional label, not as a claim about market demand.",
+  "run_notes": [
+    "Source: public Arbeitnow job-board API; follows pagination links and scans up to five newest pages, matching title and advertised location fields.",
+    "Postings analysed: 0",
+    "Posting dates available: 0/0",
+    "Analysis batches: 1 (maximum 200 postings per batch)",
+    "Search broadenings used: 2 (maximum 2)",
+    "Broad retries drop seniority modifiers, then apply known title aliases while retaining core role terms and location.",
+    "Salary conversions: hourly × 2,080; weekly × 52; monthly × 12. Currencies are not converted or pooled.",
+    "The source does not provide candidate supply or time-to-fill data; hiring outlook is provisional.",
+    "Location match categories: exact=0, known_variant=0, regional_remote=0, countrywide_remote=0.",
+    "No model-selected jobs tool call was executed; deterministic search fallback was used.",
+    "No LLM market analysis was completed; deterministic analysis was used.",
+    "No postings were available; verify public jobs API availability and the role/location.",
+    "The posting sample is below the target of 30.",
+    "Salary coverage is unavailable because no postings were returned.",
+    "No model provider configured; deterministic search fallback used.",
+    "Jobs API tool error: Arbeitnow pagination stopped before all linked pages were fetched",
+    "LLM market analysis skipped because no postings were retrieved."
+  ]
+}

@@ -1,21 +1,34 @@
 {
-  "summary": "For Software Engineer in Austin, 0 relevant, deduplicated postings were available after clarification.",
+  "summary": "Found 0 matching postings for Software Engineer in Austin. 0 were posted in the last 30 days, and salary coverage unavailable because no postings were found.",
   "insights": [
-    {"finding": "No live postings were returned in this credential-free demonstration.", "confidence": "Low", "postings_behind": 0}
+    {
+      "finding": "0 deduplicated postings were found; 0 were posted in the last 7 days and 0 in the last 30 days.",
+      "confidence": "Low",
+      "postings_behind": 0
+    },
+    {
+      "finding": "Employer distribution could not be established from the returned records.",
+      "confidence": "Low",
+      "postings_behind": 0
+    },
+    {
+      "finding": "Salary coverage is unavailable because no postings were found.",
+      "confidence": "Low",
+      "postings_behind": 0
+    }
   ],
   "recommendations": {
     "suggested_title": "Software Engineer",
-    "salary_band": "Insufficient disclosed pay data",
+    "salary_band": null,
     "top_skills": []
   },
-  "hiring_outlook": "Hard to fill",
-  "hiring_outlook_reason": "The sample is empty, so this is a data-availability warning rather than evidence of talent scarcity.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Hiring outlook cannot be confidently established from job-posting counts alone; Competitive is included only as the required provisional label, not as a claim about market demand.",
   "run_notes": [
-    "Clarifying question: Which discipline or specialization do you mean for this role?",
-    "Answer: Software",
-    "Clarifying question: Do you mean a specific city or the whole state?",
-    "Answer: Austin",
+    "Questions: Which discipline or specialization do you mean for this role? Answer: Software.",
+    "Question: Do you mean a specific city or the whole state? Answer: Austin.",
     "Postings analysed: 0",
-    "Search broadenings used: 2"
+    "No matches were found in the public source response for this role and location.",
+    "No salary estimate or skill recommendation was generated from an empty sample."
   ]
 }

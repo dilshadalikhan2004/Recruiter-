@@ -4,7 +4,7 @@
 
 **Goal:** Build a working LangGraph/LangChain talent market scout with an interruptible Streamlit interface.
 
-**Architecture:** Typed Pydantic models feed a LangGraph StateGraph with conditional clarification and retry routes. Arbeitnow is exposed through a LangChain tool and provider fallbacks supply model-based planning and analysis.
+**Architecture:** A typed LangGraph StateGraph handles conditional clarification and retry routes. The model may select and execute the Arbeitnow LangChain tool; deterministic analysis computes evidence-backed metrics and avoids model-generated numeric claims.
 
 **Tech Stack:** Python, LangGraph, LangChain, Pydantic, Arbeitnow, Streamlit, pytest.
 
@@ -27,7 +27,7 @@ Create the dependency manifest, environment template, Pydantic models, and state
 Create the `@tool` Arbeitnow search with normalized postings, deduplication, and graceful API failure data.
 
 ### Task 3: Graph orchestration
-Implement all graph nodes and conditional edges: clarification, planning, fetching, retry, batching, and final brief generation.
+Implement all graph nodes and conditional edges: clarification, model-selected tool execution with deterministic fallback, fetching, retry, batching, and final brief generation. Cache the compiled graph so checkpointed pauses resume across Streamlit reruns.
 
 ### Task 4: Streamlit interface
 Create an interface that starts runs, collects clarification answers, resumes the same thread, and renders JSON and Markdown.

@@ -1,27 +1,33 @@
-# Market Brief: Software Engineer
+# Talent Market Brief: Software Engineer — Austin
 
-For Software Engineer in Austin, 0 relevant, deduplicated postings were available after clarification.
+## Summary
 
-## Questions and answers
+Found 0 matching postings for Software Engineer in Austin. 0 were posted in the last 30 days, and salary coverage unavailable because no postings were found.
 
-- Which discipline or specialization do you mean for this role? — Software
-- Do you mean a specific city or the whole state? — Austin
+## Clarifying questions and answers
 
-## Insights
+- **Question:** Which discipline or specialization do you mean for this role? **Answer:** Software
+- **Question:** Do you mean a specific city or the whole state? **Answer:** Austin
 
-- **Low** (0 postings): No live postings were returned in this credential-free demonstration.
+## Market insights
 
-## Hiring outlook
-
-**Hard to fill:** The sample is empty, so this is a data-availability warning rather than evidence of talent scarcity.
+- **Finding:** 0 deduplicated postings were found; 0 were posted in the last 7 days and 0 in the last 30 days. **Confidence:** Low. **Postings:** 0.
+- **Finding:** Employer distribution could not be established from the returned records. **Confidence:** Low. **Postings:** 0.
+- **Finding:** Salary coverage is unavailable because no postings were found. **Confidence:** Low. **Postings:** 0.
 
 ## Recommendations
 
 - **Suggested title:** Software Engineer
-- **Salary band:** Insufficient disclosed pay data
-- **Top skills:** None established
+- **Salary band:** Not enough comparable salary data
+- **Top skills:** None established from the empty sample
+
+## Hiring outlook
+
+**Competitive** — Hiring outlook cannot be confidently established from job-posting counts alone; Competitive is included only as the required provisional label, not as a claim about market demand.
 
 ## Run notes
 
-- Postings analysed: 0
-- Search broadenings used: 2
+- The clarification interrupt resumed on the same thread.
+- The public source returned no matches for Software Engineer in Austin.
+- Deterministic search fallback was used; no model-selected tool call is claimed for this run.
+- No salary estimate or skill recommendation was generated from an empty sample.

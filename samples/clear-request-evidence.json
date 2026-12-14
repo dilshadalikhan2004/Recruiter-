@@ -1,0 +1,53 @@
+{
+  "captured_date": "2026-12-13",
+  "source": "Arbeitnow public job-board API, page 1",
+  "raw_records_on_page": 300,
+  "workflow": {
+    "mode": "live local LLM tool call",
+    "model": "Ollama qwen2.5:3b",
+    "tool": "search_jobs",
+    "tool_call_executed": true,
+    "request": {
+      "role": "Senior Engineer",
+      "location": "Berlin"
+    },
+    "unique_postings_returned": 5
+  },
+  "postings": [
+    {
+      "title": "Senior Frontend Engineer (gn)",
+      "company": "Ingestro",
+      "location": "Berlin, Berlin, Germany",
+      "created": 1797165090,
+      "url": "https://www.arbeitnow.com/jobs/companies/ingestro/senior-frontend-engineer-gn-berlin-379460"
+    },
+    {
+      "title": "Senior Lead QA Engineer",
+      "company": "Lovehoney Group",
+      "location": "Berlin",
+      "created": 1797131252,
+      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-lead-qa-engineer-berlin-189033"
+    },
+    {
+      "title": "Senior Full Stack Engineer - Agentic Command and Control (All genders)",
+      "company": "Skdse",
+      "location": "Berlin; Munich, Bavaria",
+      "created": 1797112516,
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-full-stack-engineer-agentic-command-and-control-all-genders-berlin-munich-bavaria-40978"
+    },
+    {
+      "title": "Machine Learning Engineer - Agentic Command & Control (All genders)",
+      "company": "Skdse",
+      "location": "Berlin; Munich, Bavaria",
+      "created": 1797112516,
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323"
+    },
+    {
+      "title": "Web Developer | Full Time (m/w/d)",
+      "company": "CONROO GmbH",
+      "location": "Berlin",
+      "created": 1797103832,
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627"
+    }
+  ]
+}

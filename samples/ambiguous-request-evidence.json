@@ -1,0 +1,39 @@
+{
+  "captured_date": "2026-12-13",
+  "source": "Arbeitnow public job-board API, page 1",
+  "workflow": {
+    "mode": "deterministic fallback",
+    "initial_request": {
+      "role": "Engineer",
+      "location": "Texas"
+    },
+    "clarifying_questions": [
+      "Which discipline or specialization do you mean for this role?",
+      "Do you mean a specific city or the whole state?"
+    ],
+    "answers": {
+      "role_specialization": "Software",
+      "location": "Austin"
+    },
+    "resumed_request": {
+      "role": "Software Engineer",
+      "location": "Austin"
+    },
+    "resumed_on_same_thread": true,
+    "unique_postings_returned": 0
+  },
+  "additional_source_probe": {
+    "query": {
+      "role": "Data Analyst",
+      "location": "Bangalore"
+    },
+    "pages_checked": [
+      {"page": 1, "raw_postings": 300, "exact_title_and_location_matches": 0},
+      {"page": 2, "raw_postings": 300, "exact_title_and_location_matches": 0},
+      {"page": 3, "raw_postings": 300, "exact_title_and_location_matches": 0},
+      {"page": 4, "raw_postings": 300, "exact_title_and_location_matches": 0}
+    ],
+    "limitation": "This is a four-page source sample, not proof that the entire API has no matching postings."
+  },
+  "postings": []
+}
