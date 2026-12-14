@@ -1,61 +1,63 @@
 {
-  "summary": "Found 0 matching postings for Software Engineer in Texas. Posting dates are unavailable; salary coverage unavailable because no postings were found.",
+  "summary": "Found 2 matching postings for Software Engineer in Germany. 2 were posted in the last 30 days among 2 postings with valid dates; 0.0% included salary values.",
   "insights": [
     {
-      "finding": "0 deduplicated postings were found; posting dates are unavailable.",
+      "finding": "2 deduplicated postings were found; among 2 with posting dates, 2 were posted in the last 7 days and 2 in the last 30 days.",
+      "confidence": "Low",
+      "postings_behind": 2,
+      "evidence_explanation": "2 of 2 postings had parseable source dates; recency counts use only those records.",
+      "evidence_coverage": 1.0
+    },
+    {
+      "finding": "Most frequent employers in this sample: Quantum-Systems GmbH (1), Jobgether (1).",
+      "confidence": "Low",
+      "postings_behind": 2,
+      "evidence_explanation": "2 of 2 postings had a known employer; unknown employer values were excluded from the distribution.",
+      "evidence_coverage": 1.0
+    },
+    {
+      "finding": "0% of postings included salary values; salary coverage is unavailable.",
       "confidence": "Low",
       "postings_behind": 0,
-      "evidence_explanation": "0 of 0 postings had parseable source dates; recency counts use only those records.",
+      "evidence_explanation": "0 of 2 postings disclosed numeric salary; 0 had a supported currency and period.",
       "evidence_coverage": 0.0
     },
     {
-      "finding": "Employer distribution could not be established from the returned records.",
+      "finding": "Most-mentioned skills, counted once per posting: Communication (1 postings).",
       "confidence": "Low",
-      "postings_behind": 0,
-      "evidence_explanation": "0 of 0 postings had a known employer name.",
-      "evidence_coverage": 0.0
-    },
-    {
-      "finding": "Salary coverage is unavailable because no postings were found.",
-      "confidence": "Low",
-      "postings_behind": 0,
-      "evidence_explanation": "0 of 0 postings disclosed numeric salary; 0 had a supported currency and period.",
-      "evidence_coverage": 0.0
-    },
-    {
-      "finding": "No recognized skills were found in the returned posting titles or descriptions.",
-      "confidence": "Low",
-      "postings_behind": 0,
-      "evidence_explanation": "0 of 0 postings contained a recognized skill term.",
-      "evidence_coverage": 0.0
+      "postings_behind": 1,
+      "evidence_explanation": "1 of 2 postings contained at least one recognized skill term; each normalized skill was counted once per posting.",
+      "evidence_coverage": 0.5
     }
   ],
   "recommendations": {
     "suggested_title": "Software Engineer",
     "salary_band": null,
-    "top_skills": []
+    "top_skills": [
+      "Communication"
+    ]
   },
   "hiring_outlook": "Competitive",
   "hiring_outlook_reason": "Hiring outlook cannot be confidently established from job-posting counts alone; Competitive is included only as the required provisional label, not as a claim about market demand.",
   "run_notes": [
     "Source: public Arbeitnow job-board API; follows pagination links and scans up to five newest pages, matching title and advertised location fields.",
-    "Postings analysed: 0",
-    "Posting dates available: 0/0",
+    "Postings analysed: 2",
+    "Posting dates available: 2/2",
     "Analysis batches: 1 (maximum 200 postings per batch)",
     "Search broadenings used: 2 (maximum 2)",
     "Broad retries drop seniority modifiers, then apply known title aliases while retaining core role terms and location.",
     "Salary conversions: hourly × 2,080; weekly × 52; monthly × 12. Currencies are not converted or pooled.",
     "The source does not provide candidate supply or time-to-fill data; hiring outlook is provisional.",
-    "Location match categories: exact=0, known_variant=0, regional_remote=0, countrywide_remote=0.",
-    "Clarifying questions: [\"Which discipline or specialization do you mean for this role?\", \"Do you mean a specific city or the whole state?\"]",
-    "Answers: {\"role_specialization\": \"Software\", \"location_scope\": \"whole state\", \"location\": \"Texas\"}",
+    "Location match categories: exact=2, known_variant=0, regional_remote=0, countrywide_remote=0.",
+    "Search broadening levels represented: level 0=2.",
+    "Clarifying questions: [\"Which discipline or specialization do you mean for this role?\"]",
+    "Answers: {\"role_specialization\": \"Software\"}",
     "No model-selected jobs tool call was executed; deterministic search fallback was used.",
     "No LLM market analysis was completed; deterministic analysis was used.",
-    "No postings were available; verify public jobs API availability and the role/location.",
     "The posting sample is below the target of 30.",
-    "Salary coverage is unavailable because no postings were returned.",
+    "No usable salary values were returned.",
     "No model provider configured; deterministic search fallback used.",
     "Jobs API tool error: Arbeitnow pagination stopped before all linked pages were fetched",
-    "LLM market analysis skipped because no postings were retrieved."
+    "No model provider initialized or configured; deterministic market analysis used."
   ]
 }

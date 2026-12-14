@@ -60,17 +60,17 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 py -m pip install -r requirements.txt
 if (-not (Test-Path .env)) { Copy-Item .env.example .env }
-$env:LLM_PROVIDER = "none"
+$env:LLM_PROVIDER = "auto"
 py -m streamlit run app.py
 ```
 
-Set `LLM_PROVIDER` to a configured provider if you want to test model calls; never commit `.env`. Run the test suite with `py -m pytest -q`.
+With `auto`, the app tries a configured hosted provider first, then reports and uses deterministic fallback if no provider is configured or a call fails. Configure a provider key for actual LLM calls; never commit `.env`. Run the test suite with `py -m pytest -q`.
 
 ## Jobs data
 
 The agent uses the public Arbeitnow job-board API. It requires no account, API key, or payment. The API's coverage varies by geography and its available salary fields may be sparse. The agent follows `links.next`, deduplicates results, and scans at most five newest pages per cache refresh. It logs counts for raw, unique, title-matched, location-matched, and final postings without logging credentials. Search retries drop seniority modifiers and apply known title aliases while retaining core role terms and the requested location, including short tokens such as “AI”. Successful page responses are cached for five minutes; the five-page safety limit can miss older matches and avoid overloading this public API.
 
-The [clear-request sample](./samples/clear_request/brief.md) records a Data Analyst / Bangalore run with no matches in the five-page scan; the API indicated more pages may remain, so this is not evidence that the whole market has no postings. The [ambiguous-request sample](./samples/ambiguous_request/brief.md) records Engineer / Texas, both clarification questions, same-thread resume, and the user's whole-state answer. Each folder includes the request, questions and answers, Pydantic brief, source postings, and run metadata. Older flat sample files remain unchanged as historical snapshots. These are point-in-time captures; postings may expire or change.
+The [clear-request sample](./samples/clear_request/brief.md) records a Data Analyst / Germany run with no matches in its five-page scan; the API indicated more pages may remain, so this is not evidence that the whole market has no postings. The [ambiguous-request sample](./samples/ambiguous_request/brief.md) records Engineer / Germany, the role-specialization question, same-thread resume with “Software,” and two matching postings. Each folder includes the request, questions and answers, Pydantic brief, source postings, and run metadata. Older flat sample files remain unchanged as historical snapshots. These are point-in-time captures; postings may expire or change.
 
 ## Evidence and confidence
 

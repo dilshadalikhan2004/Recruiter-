@@ -2,7 +2,7 @@
 
 ## Summary
 
-Found 0 matching postings for Data Analyst in Bangalore. Posting dates are unavailable; salary coverage unavailable because no postings were found.
+Found 0 matching postings for Data Analyst in Germany. Posting dates are unavailable; salary coverage unavailable because no postings were found.
 
 ## Insights
 

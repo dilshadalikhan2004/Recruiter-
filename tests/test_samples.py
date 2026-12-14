@@ -67,15 +67,24 @@ def test_current_clear_sample_is_validated_and_has_no_clarification():
     evidence = json.loads((folder / "postings.json").read_text(encoding="utf-8"))
     metadata = json.loads((folder / "run_metadata.json").read_text(encoding="utf-8"))
 
-    assert request["request"] == {"role": "Data Analyst", "location": "Bangalore"}
+    assert request["request"] == {"role": "Data Analyst", "location": "Germany"}
     assert questions["questions_asked"] == []
     assert questions["resumed_on_same_thread"] is False
-    assert len(evidence["postings"]) == 0
-    assert "0 matching postings" in brief.summary
+    assert "Data Analyst in Germany" in brief.summary
+    analyzed_count = int(next(
+        note.split(":", 1)[1].strip()
+        for note in brief.run_notes
+        if note.startswith("Postings analysed:")
+    ))
+    assert len(evidence["postings"]) == analyzed_count
+    assert all(
+        posting["url"].startswith("https://www.arbeitnow.com/jobs/")
+        for posting in evidence["postings"]
+    )
     assert metadata["model_provider_enabled"] is False
-    assert metadata["pagination_page_limit"] == 5
-    assert metadata["api_page_scan"]["pages"] == 5
-    assert metadata["api_page_scan"]["pagination_truncated"] is True
+    assert metadata["api_page_scan"]["page_limit"] == 5
+    assert 1 <= metadata["api_page_scan"]["pages"] <= 5
+    assert isinstance(metadata["api_page_scan"]["pagination_truncated"], bool)
     assert metadata["api_page_scan"]["later_search_attempts_reused_cached_pages"] is True
     assert brief.summary in (folder / "brief.md").read_text(encoding="utf-8")
     assert all(item.evidence_explanation for item in brief.insights)
@@ -99,14 +108,24 @@ def test_current_ambiguous_sample_records_same_thread_resume():
     )
     request = json.loads((folder / "request.json").read_text(encoding="utf-8"))
     questions = json.loads((folder / "questions.json").read_text(encoding="utf-8"))
+    evidence = json.loads((folder / "postings.json").read_text(encoding="utf-8"))
     metadata = json.loads((folder / "run_metadata.json").read_text(encoding="utf-8"))
 
-    assert request["request"] == {"role": "Engineer", "location": "Texas"}
-    assert len(questions["questions_asked"]) == 2
+    assert request["request"] == {"role": "Engineer", "location": "Germany"}
+    assert len(questions["questions_asked"]) == 1
     assert questions["resumed_on_same_thread"] is True
     assert questions["answers"]["role_specialization"] == "Software"
-    assert questions["answers"]["location_scope"] == "whole state"
-    assert questions["answers"]["location"] == "Texas"
+    assert "location_scope" not in questions["answers"]
     assert metadata["model_selected_tool_call_executed"] is False
-    assert "Software Engineer in Texas" in brief.summary
+    assert "Software Engineer in Germany" in brief.summary
+    analyzed_count = int(next(
+        note.split(":", 1)[1].strip()
+        for note in brief.run_notes
+        if note.startswith("Postings analysed:")
+    ))
+    assert len(evidence["postings"]) == analyzed_count
+    assert all(
+        posting["url"].startswith("https://www.arbeitnow.com/jobs/")
+        for posting in evidence["postings"]
+    )
     assert all(item.evidence_explanation for item in brief.insights)

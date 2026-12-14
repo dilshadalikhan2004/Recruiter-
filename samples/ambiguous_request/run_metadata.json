@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-14T06:36:44.645191+00:00",
+  "captured_at": "2026-12-14T07:02:43.697781+00:00",
   "source": "https://www.arbeitnow.com/api/job-board-api",
   "execution_mode": "deterministic search and analysis; LLM_PROVIDER=none",
   "model_provider_enabled": false,
@@ -7,54 +7,54 @@
   "graph_search_tool_calls": [
     {
       "title": "Software Engineer",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 0,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
     },
     {
       "title": "Software Engineering",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 0,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
     },
     {
       "title": "Software Engineer",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 1,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
     },
     {
       "title": "Software Engineering",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 1,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
     },
     {
       "title": "Software Engineer",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 2,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
     },
     {
       "title": "Software Engineering",
-      "location": "Texas",
+      "location": "Germany",
       "broadening_level": 2,
-      "result_count": 0,
+      "result_count": 2,
       "errors": [
         "Arbeitnow pagination stopped before all linked pages were fetched"
       ]
@@ -66,7 +66,6 @@
     "page_limit": 5,
     "later_search_attempts_reused_cached_pages": true
   },
-  "pagination_page_limit": 5,
   "same_thread_resume": true,
   "notes": "Captured from the running LangGraph against the public API. No model was initialized and no posting data was fabricated."
 }
